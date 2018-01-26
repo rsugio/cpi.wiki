@@ -1,1 +1,1 @@
-Welcome to the cpi wiki!
+[HomeRU](HomeRU)
