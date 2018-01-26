@@ -18,3 +18,50 @@
 * Имя и идентификатор потока — для собственного журналирования, например
 * Код тенанта — ну, много причин
 
+
+***
+Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ⚗Ѵ
+
+Java version:	1.7.0_151
+
+Groovy version:	2.2.1
+
+Camel version:	2.17.4-sap-11
+
+Camel uptime:	10 minutes
+
+IFLMAP node:	vsa3429305
+
+com.sap.it.node.tenant.name:	d0204
+
+com.sap.it.node.tenant.id:	a3e35a512
+
+com.sap.it.node.vmsize:	LITE
+
+org.apache.httpcomponents.httpclient:	4.1.3
+
+org.apache.httpcomponents.httpcore:	4.1.4
+
+
+IFlow name:	rsugio-cpi-001-showVersion
+
+CamelExchange pattern:	InOut
+
+CamelCreatedTimestamp:	2018-01-26T18:25:27.768Z
+
+SAP_MessageProcessingLogID:	AFprcpf0Sk7kwXefOpTsDpf1dqQA		//use it for navigation on MPLs. Somewhere it's MessageGuid
+
+CamelExchange id:	ID-vsa3429305-57271-1516579823823-670-5
+
+Message.bodySize:	4
+
+Message.attachmentsSize:	0
+
+Message.attachmentWrapperObjects:	[:]
+
+
+MPLactive:	true
+
+MPLlevel:	INFO
+
+
