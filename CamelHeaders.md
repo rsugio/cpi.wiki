@@ -3,8 +3,8 @@
 ## msg.headers.CamelHttpUri
 Полный адрес запроса вида https://noway.nohow:1443?azaza=lalkalalka. Если установлен то переопределяет адреса в канале (статические или динамические).
 
-`String __next = js?.d?.__next`
-`msg.setHeader('CamelHttpUri', __next)`
+`String __next = js?.d?.__next
+msg.setHeader('CamelHttpUri', __next)`
 
 
 
