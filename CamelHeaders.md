@@ -1,0 +1,4 @@
+msg.headers.CamelHttpMethod
+msg.headers.CamelHttpResponseCode
+msg.headers.CamelHttpResponseText
+CamelExceptionCaught
