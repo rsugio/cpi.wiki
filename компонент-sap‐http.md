@@ -1,4 +1,4 @@
-# Компонент sap-http
+# Компонент sap‐http
 Обычный HTTP-адаптер.
 
 Типовым отправителем является sap-http:foo?maximumBodySize=40&urlPath=/ZZZ&xsrfProtection=false&userRole=ESBMessaging.send&senderAuthType=RoleBased
